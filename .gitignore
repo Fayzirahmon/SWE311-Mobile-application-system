@@ -1,0 +1,60 @@
+# ==================================================
+# Root .gitignore for Flutter_Projects monorepo
+# Covers all sub-projects (week3, week4, week6, etc.)
+# ==================================================
+
+# ---- Flutter / Dart ----
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/.packages
+**/pubspec.lock
+
+# ---- Android ----
+**/.gradle/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/local.properties
+**/android/.idea/
+**/android/key.properties
+**/*.jks
+
+# ---- iOS / macOS ----
+**/ios/Pods/
+**/ios/.symlinks/
+**/macos/Pods/
+**/*.xcworkspace
+**/Podfile.lock
+
+# ---- IDE / Editor ----
+**/.idea/
+**/*.iml
+**/*.ipr
+**/*.iws
+.vscode/settings.json
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Misc ----
+**/*.log
+**/*.swp
+**/*.swo
+*~
+**/.history/
+**/.buildlog/
+**/migrate_working_dir/
+
+# ---- Symbolication & Obfuscation ----
+**/app.*.symbols
+**/app.*.map.json
+
+# ---- Coverage ----
+**/coverage/
+**/doc/api/
